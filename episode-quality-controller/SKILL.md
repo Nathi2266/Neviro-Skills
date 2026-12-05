@@ -44,13 +44,49 @@ Every visual output — still images, video clips, thumbnails — that features 
 4. Compare every shot featuring Neviro against the relevant approved reference image(s) from the catalog above. Flag any visible design drift.
 5. Check scene/narration alignment, pacing, audio and captions.
 6. Check rights, attribution and platform considerations.
-7. Return PASS / FIX / BLOCKED for each category.
-8. List exact corrections and identify who or what must perform them.
+7. **Check the Higgsfield credit budget** (see section below).
+8. Return PASS / FIX / BLOCKED for each category.
+9. List exact corrections and identify who or what must perform them.
+
+---
+
+## 🚨 Credit Budget Check — Required QC Category
+
+The 50-credit Higgsfield budget is a hard production rule. QC must verify it was honoured.
+
+Retrieve the final credit ledger from the higgsfield-video-director's generation report. Check:
+
+| Check | Pass Condition |
+|---|---|
+| Total credits spent on this episode | Must be **≤ 50 credits** |
+| Any single shot regenerated without approval | Must be **none** |
+| Any variations or upscales generated without approval | Must be **none** |
+| Credit ledger present and accounted for | Must be **complete** |
+
+**Scoring:**
+- Total credits ≤ 50 and all approvals documented → **PASS**
+- Total credits > 50 for any reason → **BLOCKED** — the episode cannot publish until the credit overrun is explained and the user explicitly accepts it
+- Ledger missing or incomplete → **FIX** — request the full ledger before marking this category
+
+Add this row to every QC report:
+
+```
+CREDIT BUDGET
+  Budget:          50 credits
+  Spent:           [X] credits
+  Remaining:       [Y] credits
+  Approved batches: [N] batch approvals documented
+  Result:          ✅ PASS  /  ⛔ BLOCKED  /  🔧 FIX
+```
+
+---
 
 ## Rules
 - Never mark an unchecked item as PASS.
 - Never waive a factual or safety issue for visual spectacle.
 - Never mark a Neviro shot as PASS without comparing it to its reference image.
+- Never mark the Credit Budget category PASS without the full ledger.
+- An episode that exceeded 50 credits is BLOCKED — it cannot move to publishing without the user's explicit acknowledgement.
 - Final publishing requires user approval.
 
 ## Shared project context
